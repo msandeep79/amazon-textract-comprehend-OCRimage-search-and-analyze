@@ -1,6 +1,7 @@
 """ Copyright 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved.
 SPDX-License-Identifier: MIT-0. """
 
+import utils.session
 from elasticsearch import Elasticsearch, RequestsHttpConnection
 import requests
 from aws_requests_auth.aws_auth import AWSRequestsAuth
